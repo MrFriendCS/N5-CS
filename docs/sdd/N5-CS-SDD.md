@@ -7,7 +7,8 @@ All the software code examples use Python.
 
 Python uses indentation (spaces at the beginning of a line) to show where code blocks are.
 
-These notes are focused on N5 Computing Science so some terms are used differently.  Any reference to an `array` will actually use a `list`.
+These notes are focused on N5 Computing Science so some terms are used differently.
+Any reference to an `array` will actually use a `list`.
 
 
 ## Information
