@@ -3,13 +3,13 @@
 
 ## Data types
 
-| Type    | SQL             | Comment |
-| ----    | ---             | ------- |
-| Text    | VARCHAR(`size`) | Size = number of characters |
-| Number  | INT or REAL     | |
-| Date    | DATE            | YYYY-MM-DD |
-| Time    | TIME            | HH:MM:SS |
-| Boolean | BOOL            | |
+| Type    | SQL              | Comment |
+| ----    | ---              | ------- |
+| Text    | VARCHAR(`size`)  | Size = number of characters |
+| Number  | INTEGER or FLOAT | |
+| Date    | DATE             | YYYY-MM-DD |
+| Time    | TIME             | HH:MM:SS |
+| Boolean | BOOL             | |
 
 
 ## Validation
@@ -32,7 +32,7 @@
 
 | Attribute | Key   | Type    | Size  | Req'd | Validation |
 | --------- | :---: | ----    | :---: | :---: | ---------- |
-| vehReg    | PK    | text    | 8     | Y     | Length: >=4 |
+| vehReg    | PK    | text    | 8     | Y     | Length: >= 4 |
 | make      |       | text    | 20    | N     | |
 | model     |       | text    | 20    | N     | |
 | colour    |       | text    | 15    | Y     | |
@@ -66,13 +66,13 @@ CREATE TABLE Vehicle (
 
 ``` sql
 CREATE TABLE Repair (
-    repairNo INT NOT NULL,
+    repairNo INTEGER NOT NULL,
     vehReg VARCHAR(8) NOT NULL,
     repairDate DATE,
-    costEstimate REAL 
-        CHECK (costEstimate >= 0),
+    costEstimate FLOAT 
+        CHECK (costEstimate >= 0.0),
     costActual REAL 
-        CHECK (costActual >= 0),
+        CHECK (costActual >= 0.0),
     completed BOOL NOT NULL,
     paid VARCHAR(7) NOT NULL
         CHECK (paid IN ("Nothing", "Part", "All")),

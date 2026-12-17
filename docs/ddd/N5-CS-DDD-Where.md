@@ -2,7 +2,8 @@
 
 To limit the number of records returned, the `WHERE` keyword is used with a comparison operator.
 
-**Note:** Whilst SQL keywords are not case sensitive, search terms are.  Searching for `Hello` will not find `hello`, `HELLO`, or any other variation.
+**Note:** Whilst SQL keywords are not case sensitive, search terms are.
+Searching for `Hello` will not find `hello`, `HELLO`, or any other variation.
 
 
 ## Comparison operators

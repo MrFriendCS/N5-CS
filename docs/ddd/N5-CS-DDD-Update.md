@@ -1,6 +1,8 @@
 # Modify Data
 
-**Note:** It is possible to damage the data with an `UPDATE` statement.  It is advisable to practise with a `SELECT` statement first to see if the correct record, or records, will be changed.
+**Note:** It is possible to damage the data with an `UPDATE` statement.
+It is advisable to practise with a `SELECT` statement first to see if the correct record, or records, will be changed.
+
 
 ## Single value changed
 
@@ -10,7 +12,8 @@ UPDATE Pet
     WHERE petID = 29;
 ```
 
-## Multiple  values changed
+
+## Multiple values changed
 
 ``` sql
 UPDATE Pet

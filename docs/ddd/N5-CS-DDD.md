@@ -1,5 +1,6 @@
 # Database Design and Development
 
+
 ## Notes
 
 All the database code examples use SQLite.
@@ -29,14 +30,14 @@ An individual statement will run without a semicolon but multiple statements wil
 SQLite has fewer data types than SQL.
 However, SQL datatypes can be used and SQLite will match these to it's own datatypes.
 
-| Data type     | Example data |
-| ---------     | ------------ |
-| Text          | "Cat", "01871 810100" |
-| Number (INT)  | -99, 0, 99 |
-| Number (REAL) | -99.0, 0.0, 99.0 |
-| Date          | "2024-02-29" |
-| Time          | "13:15:00" |
-| Boolean       | TRUE, FALSE |
+| Data type        | Example data |
+| ---------        | ------------ |
+| Text             | "Cat", "01871 810100" |
+| Number (INTEGER) | -99, 0, 99 |
+| Number (FLOAT)   | -99.0, 0.0, 99.0 |
+| Date             | "2024-02-29" |
+| Time             | "13:15:00" |
+| Boolean          | TRUE, FALSE |
 
 
 ## Example Data
@@ -94,6 +95,7 @@ Single line comment.
 -- This comment is not displayed
 ```
 
+
 Multiline comment.
 
 ``` sql
@@ -102,6 +104,7 @@ This comment is not displayed
 This comment is not displayed
 */
 ```
+
 
 ### Display information
 It is possible to display simple messages (DB Browser for SQLite).

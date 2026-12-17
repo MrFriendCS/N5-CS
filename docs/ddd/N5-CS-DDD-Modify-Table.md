@@ -26,12 +26,12 @@ The output will look similar to:
 
 ``` sql
 CREATE TABLE Vaccination (
-    vaxID INT NOT NULL,
-    petID INT NOT NULL,
+    vaxID INTEGER NOT NULL,
+    petID INTEGER NOT NULL,
     vaxDate DATE NOT NULL,
     name VARCHAR(30) NOT NULL,
     reaction BOOL NOT NULL,
-    price REAL NOT NULL,
+    price FLOAT NOT NULL,
     PRIMARY KEY (vaxID),
     FOREIGN KEY (petID) 
         REFERENCES pet (petID)
@@ -45,13 +45,13 @@ Create a new table by copying and pasting the output of Step 1, with the require
 
 ``` sql
 CREATE TABLE NewVaccination (
-    vaxID INT NOT NULL,
-    petID INT NOT NULL,
+    vaxID INTEGER NOT NULL,
+    petID INTEGER NOT NULL,
     vaxDate DATE NOT NULL,
     name VARCHAR(30) NOT NULL 
         CHECK (LENGTH (name) >= 2),
     reaction BOOL NOT NULL,
-    price REAL NOT NULL 
+    price FLOAT NOT NULL 
         CHECK (price >= 10 
            AND price <= 100),
     PRIMARY KEY (vaxID),
