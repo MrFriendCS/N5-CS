@@ -32,7 +32,7 @@ while dice < 1 or dice > 6:
     dice = int(input("Enter dice value: "))
 
 # Display value - info only
-print("You entered " + str(dice))
+print("You entered: " + str(dice))
 ```
 
 
@@ -42,22 +42,22 @@ Variable is assigned a value that will cause the loop condition to be true.
 
 ``` python
 # Initialise variable - not valid
-dice: int = 0
+answer: str = ""
 
 # Check value
-while dice < 1 or dice > 6:
+while answer != "up" and answer != "down":
 
-    # Get value from user and cast
-    dice = int(input("Enter dice value: "))
+    # Get value from user
+    answer = input("Enter a direction: ")
     
     # Check value
-    if dice < 1 or dice > 6:
+    if answer != "up" and answer != "down":
 
         # Display meaningful error message
-        print("Value must be from 1 to 6.")
+        print("Direction must be up or down.")
 
 # Display value - info only
-print("You entered " + str(dice))
+print("You entered: " + answer)
 ```
 
 
