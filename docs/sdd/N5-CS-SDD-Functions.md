@@ -1,5 +1,11 @@
 # Predefined Functions
 
+* A predefined function is a named section of code that has already been written and is available for a programmer to use.
+
+* A parameter allows information to be passed into a function.
+
+* A returned value is the result produced by a function.
+
 
 ## Random
 
@@ -27,7 +33,8 @@ print(myDice)
 
 ### Decimal Places
 
-The round function works with floating point values (decimals).  It returns (produces) a value that is rounded to a specified number of decimal places
+The round function works with floating point values (decimals).
+It returns (produces) a value that is rounded to a specified number of decimal places
 
 ``` python
 # Initialise variable
@@ -43,7 +50,7 @@ print(myRound)
 
 ### Whole number
 
-**Note:** Python does not always round up when a value has 5 tenths.  Instead it rounds to the nearest even number!
+**Note:** When a value is exactly halfway between two integers (.5), Python rounds to the nearest even integer.
 
 The round function can also be used to return a value without any decimal places (integer).
 
@@ -78,7 +85,8 @@ print(myRound)
 
 ## Length
 
-The length function works with strings and arrays.  It returns a number of characters in a string or the number of elements in an array.
+The length function works with strings and arrays.
+It returns a number of characters in a string or the number of elements in an array.
 
 
 ### String

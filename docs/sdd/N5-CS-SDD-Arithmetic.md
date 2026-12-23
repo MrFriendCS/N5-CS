@@ -30,7 +30,7 @@ Exponentiation (to the power of)
 
 ``` python
 # Initialise variable
-myMultiplication = 3 * 2
+myMultiplication: int = 3 * 2
 
 # Display result
 print(myMultiplication)
@@ -38,15 +38,17 @@ print(myMultiplication)
 
 ``` python
 # Initialise variable
-mySquare = 3 ** 2
+mySquare: int = 3 ** 2
 
 # Display result
 print(mySquare)
 ```
 
+In the example below, the existing value of myAge is retrieved, one is added to it, and the result replaces the existing value.
+
 ``` python
 # Initialise variable
-myAge = 21
+myAge: int = 21
 
 # Increment value
 myAge = myAge + 1

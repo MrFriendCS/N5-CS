@@ -16,13 +16,18 @@ Any reference to an `array` will actually use a `list`.
 
 ### Comments
 
-Single line comment.
+Comments are internal documentation.
+They help programmers understand the purpose of a program or section of code, making it easier to maintain.
+
+
+#### Single line comment.
 
 ``` python
-## This comment is not displayed
+# This comment is not displayed
 ```
 
-Multiline comment.
+
+#### Multiline comment.
 
 ``` python
 """

@@ -1,5 +1,9 @@
 # Standard Algorithms
 
+An algorithm is a sequence of steps used to solve a problem.
+
+A standard algorithm is a commonly used solution to a particular type of problem.
+
 
 ## Input validation
 
@@ -13,7 +17,7 @@ It can be done two different ways, initial input before the loop or within the l
 
 This approach can be easier to use when the input validation is within another loop.
 
-The conditional loop is only entered if the value entered is invalid.
+The conditional loop is only entered if the value entered, an integer, is invalid.
 
 ``` python
 # Initialise variable
@@ -38,7 +42,7 @@ print("You entered: " + str(dice))
 
 ### Input within loop
 
-Variable is assigned a value that will cause the loop condition to be true.
+The variable is assigned a value that will cause the loop condition to be true.
 
 ``` python
 # Initialise variable - not valid
@@ -62,6 +66,16 @@ print("You entered: " + answer)
 
 
 ## Running total
+
+A running total is used to add up values as a loop is executed.
+
+1. Initialise the total to zero before the loop.
+
+2. Obtain a value.
+
+3. Add the value to the total.
+
+4. Repeat steps 2 and 3 as required.
 
 
 ### Fixed loop
@@ -111,6 +125,8 @@ print("The combined age is " + str(total) + ".")
 
 
 ## Traversing a 1-D array
+
+Traversing an array means accessing each element of the array in turn, usually using a loop.
 
 Arrays store more than one value, called elements.
 Each element has a position.

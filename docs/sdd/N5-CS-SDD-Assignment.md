@@ -1,11 +1,15 @@
 # Assignment
 
 Variables are used to store values.
+Variables are initialised before they can be used.
+
+Once a variable has been initialised it can have different value assigned to it.
+
 An assignment statement has 3 parts:
 
  1. **=** is the assignment operator (an equals sign in maths)
  2. The value to be assigned is to the right of the assignment operator
- 3. The variable that the value will assigned to is to the left of the assignment operator
+ 3. The variable that the value will be assigned to is to the left of the assignment operator
 
 ```
 variableName = valueToAssign
@@ -19,34 +23,49 @@ The value *might* need to be calculated first before being assigned.
 Naming convention: **singular**
 
 ``` python
-# Assign an integer value
+# Initialise an integer value
 myInteger: int = 5
+
+# Assign an integer value
+myInteger = 6
 ```
 
 ``` python
-# Assign a real value
+# Initialise a real value
 myReal: float = 3.14
+
+# Assign a real value
+myReal = 6.28
 ```
 
 ``` python
-# Assign a character
+# Initialise a character
 myCharacter: str = "&"
+
+# Assign a character
+myCharacter = "1"
 ```
 
 ``` python
-# Assign a string
+# Initialise a string
 myString: str = "Hello"
+
+# Assign a string
+myString = "World"
 ```
 
 ``` python
-# Assign a Boolean value
+# Initialise a Boolean value
 myBoolean: bool = True
+
+# Assign a Boolean value
+myBoolean = False
 ```
 
 
 ## Data structures
 
-An array allow multiple values to be stored using a single variable, instead of using multiple variables.
+An array allows multiple values to be stored using a single variable, instead of using multiple variables.
 
 Naming convention: **plural**
 
@@ -54,25 +73,25 @@ Naming convention: **plural**
 ### All values
 
 ``` python
-# Assign an array of integers
+# Initialise an array of integers
 myArrayOfIntegers: list[int] = [56, 34, 2, 85, 51]
 ```
 
 ``` python
-# Assign an array with many values - split over lines
-myLongArray: list[str] = ["Monday", "Tuesday", "Wednesday", "Thursday", 
+# Initialise an array with many values - split over lines
+myLongArrayOfStrings: list[str] = ["Monday", "Tuesday", "Wednesday", "Thursday", 
                           "Friday", "Saturday", "Sunday"]
 ```
 
 ``` python
-# Assign an array of strings - default values
-myArrayOfStrings: list[str]  = ["" for index in range(4)]
+# Initialise an array of strings - default values
+myBlankArrayOfStrings: list[str]  = ["" for index in range(4)]
 ```
 
 
 ### Individual value
 
-Elements in an array are numbered, starting at zero.
+In Python, the first element of an array has an index of zero.
 
 
 #### Data in
@@ -84,7 +103,7 @@ Elements are accessed using the subscript operator `[ ]` and the index position 
 print(myArrayOfStrings)
 
 # Assign a value to an element
-myArrayOfStrings[0] = 65
+myArrayOfStrings[0] = "Hello"
 ```
 
 

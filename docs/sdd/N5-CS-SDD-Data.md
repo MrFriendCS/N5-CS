@@ -6,9 +6,9 @@
 
 ### Character
 
-A single character: letter, number, or symbol.
+A character is a single letter, digit, symbol or space.
 Contained in quote marks.
-Python use the string data type for both characters and strings.
+Python uses the string data type for both characters and strings.
 
 ``` python
 "a"
@@ -19,10 +19,11 @@ Python use the string data type for both characters and strings.
 
 ### String
 
-A string of characters.
+A string is a sequence of zero or more characters.
 Contained in quote marks.
 
 ``` python
+""
 "Hello world"
 "00.1200"
 ",./#';"
@@ -32,7 +33,7 @@ Contained in quote marks.
 
 ### Integer
 
-A whole number, positive and negative.
+An integer is a whole number that can be positive, negative or zero.
 _Not_ contained in quotes.
 
 ``` python
@@ -44,7 +45,7 @@ _Not_ contained in quotes.
 
 ### Real
 
-A decimal number, positive and negative.
+A real number is a number that has a fractional (decimal) part.
 _Not_ contained in quotes.
 
 ``` python
@@ -56,7 +57,7 @@ _Not_ contained in quotes.
 
 ### Boolean
 
-A binary choice.
+A Boolean can hold one of two values, True or False.
 _Not_ contained in quotes.
 
 ``` python
@@ -67,7 +68,10 @@ False
 
 ## Data structure
 
-An array can hold multiple values of the same data type, all within square brackets (`[ ]`).
+An array is a data structure that stores a collection of values of the same data type under a single variable name.
+Each value is called an element, and each element can be accessed using its index position.
+
+The values are within square brackets (`[ ]`).
 
 
 ### Array of characters

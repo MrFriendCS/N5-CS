@@ -3,7 +3,7 @@
 
 ## Simple
 
-Selection makes use of a comparison operator to decide what to do.
+Selection uses a comparison operator to allow a program to choose which instructions to execute depending on whether a condition is True or False.
 
 
 ### Example 1 - if
@@ -84,7 +84,7 @@ else:
 Only the section of code for the first comparison that is `True` is run.
 There can be multiple `elif` statements, and the `else` is optional.  
 
-Numerical values are compared in order: largest to smallest (_see below_), or smallest to largest.
+Numerical values are compared in order: largest to smallest, or smallest to largest (_see below_).
 
 ``` python
 # Initialise variable

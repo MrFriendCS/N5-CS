@@ -83,3 +83,23 @@ if age >= 18 and not banned:
     # Both True: display message
     print("You can go to the pub.")
 ```
+
+
+## Example 5 - Within Limits
+
+``` python
+# Valid score
+if score >= 0 and score <= 100:
+
+    print("Valid")
+```
+
+
+## Example 6 - Outwith Limits
+
+``` python
+# Invalid score
+if score < 0 or score > 100:
+
+    print("Invalid")
+```

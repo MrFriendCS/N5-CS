@@ -25,7 +25,9 @@ print(phrase)
 
 ## Non-string input 
 
-Values that have a different datatype must be cast from string to the correct datatype, using one of the following functions:
+Values that have a different datatype must be cast from a string to the required datatype.
+
+Use one of the following functions:
 
 ```python
 # Initialise variables

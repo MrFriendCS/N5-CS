@@ -1,6 +1,6 @@
 # Logical Operators
 
-Compare more than one set of values to produce a Boolean answer of `True` or `False`.
+Logical operators are used to combine or reverse Boolean values.
 
 
 ## AND

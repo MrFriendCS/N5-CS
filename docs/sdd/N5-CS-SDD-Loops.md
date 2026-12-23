@@ -1,12 +1,14 @@
 #  Loops
 
+Loops are used to repeat code.
+
 
 ## Fixed loop (for)
 
 Before a fixed loop starts, the number of times it will run ***is*** stated.
 
 The range function produces a sequence of values.
-The last value in the sequence is always one less than the `stop` value:
+The `stop` value is never included in the sequence of values:
 
 ``` python
 range(stop)  ## Starts from 0
@@ -44,7 +46,7 @@ for counter in range(1, 10):
 ```
 
 
-### Example 3 - Start, stop, and stop values
+### Example 3 - Start, stop, and step values
 
 Display the odd numbers from 1 to 9.
 

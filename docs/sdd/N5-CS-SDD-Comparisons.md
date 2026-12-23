@@ -1,6 +1,7 @@
 # Comparison Operators
 
-Comparison operators are used to compare one value with another.   All of the following examples produce a Boolean answer of `True` or `False`.
+Comparison operators are used to compare one value with another.
+All of the following examples produce a Boolean answer of `True` or `False`.
 
 Equality (the same as)
 ``` python
