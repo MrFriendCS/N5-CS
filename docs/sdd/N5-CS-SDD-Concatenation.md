@@ -73,7 +73,7 @@ print(combined)
 
 ## Non-arrays
 
-To extend an array with something that is not an array, it must be placed in square bracket `[ ]`.
+To extend an array with something that is not an array, it must be placed in square brackets `[ ]`.
 
 ``` python
 # Initialise variables
@@ -81,7 +81,7 @@ myArray: list[int] = [0, 1, 1, 2, 3, 5]
 myInt: int = 8
 combined: list[int] = []
 
-# Cast to array and concatenate
+# Create a single-element array and concatenate
 combined = myArray + [myInt]
 
 # Display result

@@ -3,7 +3,7 @@
 
 ## String input
 
-**Note:** Anything from the keyboard is a *string*.
+**Note:** In Python, the input() function always returns a **string**.
 
 ```python
 # Initialise variables
@@ -25,7 +25,7 @@ print(phrase)
 
 ## Non-string input 
 
-Values that have a different datatype must be cast from a string to the required datatype.
+Values that have a different data type must be cast from a string to the required datatype.
 
 Use one of the following functions:
 

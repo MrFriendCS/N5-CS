@@ -88,6 +88,9 @@ if age >= 18 and not banned:
 ## Example 5 - Within Limits
 
 ``` python
+# Initialise variable
+score: int = 50
+
 # Valid score
 if score >= 0 and score <= 100:
 
@@ -98,6 +101,9 @@ if score >= 0 and score <= 100:
 ## Example 6 - Outwith Limits
 
 ``` python
+# Initialise variable
+score: int = -50
+
 # Invalid score
 if score < 0 or score > 100:
 

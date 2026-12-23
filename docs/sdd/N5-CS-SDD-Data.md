@@ -45,7 +45,7 @@ _Not_ contained in quotes.
 
 ### Real
 
-A real number is a number that has a fractional (decimal) part.
+A real number is a number that can have a fractional (decimal) part.
 _Not_ contained in quotes.
 
 ``` python
@@ -71,7 +71,7 @@ False
 An array is a data structure that stores a collection of values of the same data type under a single variable name.
 Each value is called an element, and each element can be accessed using its index position.
 
-The values are within square brackets (`[ ]`).
+In Python, the values are contained within square brackets ([ ]).
 
 
 ### Array of characters
@@ -107,3 +107,15 @@ The values are within square brackets (`[ ]`).
 ``` python
 [True, True, False]
 ```
+
+
+## Choosing a data type
+
+| Information             | Appropriate type  | Reason |
+| -----------             | ----------------  | ------ |
+| Pupil's initial         | Character         | Only one character required |
+| Telephone number        | String            | Leading zeros must be retained |
+| Number of passengers    | Integer           | Whole numbers required |
+| Journey distance        | Real              | Fractional values possible |
+| Sailing cancelled       | Boolean           | Two possible states |
+| Daily passenger numbers | Array of integers | Multiple related whole numbers |

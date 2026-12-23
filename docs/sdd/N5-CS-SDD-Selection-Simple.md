@@ -3,7 +3,7 @@
 
 ## Simple
 
-Selection uses a comparison operator to allow a program to choose which instructions to execute depending on whether a condition is True or False.
+Selection allows a program to choose which instructions to execute depending on whether a condition is True or False.
 
 
 ### Example 1 - if
@@ -46,6 +46,8 @@ else:
 
 ### Example 3 - Nested if
 
+Nested selection occurs when a selection statement is placed inside another selection statement.
+
 Only the section of code for the first comparison that is `True` is run.
 There can be multiple `if` statements, and the `else` is optional.
 
@@ -63,7 +65,7 @@ if score >= 80:
 
 else:
 
-  # Nested if
+    # Nested if
 
     # Check value
     if score >= 50:

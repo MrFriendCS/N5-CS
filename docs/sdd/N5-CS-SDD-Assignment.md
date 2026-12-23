@@ -1,9 +1,10 @@
 # Assignment
 
-Variables are used to store values.
-Variables are initialised before they can be used.
+* Variables are used to store values.
 
-Once a variable has been initialised it can have different value assigned to it.
+* Initialisation gives a variable its starting value.
+
+* Once a variable has been initialised, a different value can be assigned to it.
 
 An assignment statement has 3 parts:
 
@@ -100,10 +101,10 @@ Elements are accessed using the subscript operator `[ ]` and the index position 
 
 ``` python
 # Display the array
-print(myArrayOfStrings)
+print(myBlankArrayOfStrings)
 
 # Assign a value to an element
-myArrayOfStrings[0] = "Hello"
+myBlankArrayOfStrings[0] = "Hello"
 ```
 
 
@@ -113,10 +114,10 @@ Elements are accessed using the subscript operator `[ ]` and the index position 
 
 ``` python
 # Display the array
-print(myArrayOfStrings)
+print(myBlankArrayOfStrings)
 
 # Access a value in an array
-print(myArrayOfStrings[0])
+print(myBlankArrayOfStrings[0])
 ```
 
 
