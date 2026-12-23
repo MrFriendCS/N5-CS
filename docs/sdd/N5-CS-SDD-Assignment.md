@@ -67,11 +67,31 @@ myArrayOfStrings: list[str]  = ["" for index in range(4)]
 ### Individual value
 
 Elements in an array are numbered, starting at zero.
-They  are accessed using the subscript operator `[ ]` and the index position of the element.
+
+
+#### Data in
+
+Elements are accessed using the subscript operator `[ ]` and the index position of the element.
 
 ``` python
+# Display the array
+print(myArrayOfStrings)
+
 # Assign a value to an element
-myArrayOfIntegers[0] = 65
+myArrayOfStrings[0] = 65
+```
+
+
+#### Data out
+
+Elements are accessed using the subscript operator `[ ]` and the index position of the element.
+
+``` python
+# Display the array
+print(myArrayOfStrings)
+
+# Access a value in an array
+print(myArrayOfStrings[0])
 ```
 
 
