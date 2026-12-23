@@ -199,8 +199,3 @@ for score in scores:
 ```
 
 This is known as a `for each` loop.
-
-
-## Multiple arrays
-
-A program can use more than one array, in the same way that a program can use multiple variables.

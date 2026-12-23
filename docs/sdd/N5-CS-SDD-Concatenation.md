@@ -73,7 +73,7 @@ print(combined)
 
 ## Non-arrays
 
-To extend an array with something that is not an array, it must be placed in square brackets `[ ]`.
+To To concatenate a single value with an array, the value can be placed in square brackets [ ] to create a single-element array.
 
 ``` python
 # Initialise variables

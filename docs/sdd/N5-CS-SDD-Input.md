@@ -25,7 +25,7 @@ print(phrase)
 
 ## Non-string input 
 
-Values that have a different data type must be cast from a string to the required datatype.
+Values that have a different data type must be cast from a string to the required data type.
 
 Use one of the following functions:
 

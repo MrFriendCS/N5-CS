@@ -48,7 +48,7 @@ else:
 
 Nested selection occurs when a selection statement is placed inside another selection statement.
 
-Only the section of code for the first comparison that is `True` is run.
+In this example, only the section of code for the first comparison that is `True` is run.
 There can be multiple `if` statements, and the `else` is optional.
 
 Numerical values are compared in order: largest to smallest (_see below_), or smallest to largest.

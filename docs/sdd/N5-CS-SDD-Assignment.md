@@ -121,6 +121,11 @@ print(myBlankArrayOfStrings[0])
 ```
 
 
+### Multiple arrays
+
+A program can use more than one array, in the same way that a program can use multiple variables.
+
+
 ## Type Hinting
 
 Type hinting is used to show what data type or data structure a variable should hold.
