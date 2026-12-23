@@ -16,6 +16,8 @@ The value *might* need to be calculated first before being assigned.
 
 ## Data types
 
+Naming convention: **singular**
+
 ``` python
 # Assign an integer value
 myInteger: int = 5
@@ -43,6 +45,10 @@ myBoolean: bool = True
 
 
 ## Data structures
+
+An array allow multiple values to be stored using a single variable, instead of using multiple variables.
+
+Naming convention: **plural**
 
 
 ### All values
