@@ -24,7 +24,7 @@ Just using the field name would be _ambiguous_.
 SELECT *
     FROM Pet,
          Vaccination
-    WHERE pet.petID = vaccination.petID;
+    WHERE Pet.petID = Vaccination.petID;
 ```
 
 ``` sql

@@ -8,7 +8,7 @@ They will work with [DB Browser for SQLite](https://sqlitebrowser.org/).
 
 These notes are focused on N5 Computing Science so some terms might be used differently.
 
-SQLite, and SQL, keywords are not-case sensitive.
+SQL keywords are not case-sensitive.
 In these notes, keywords are written in uppercase to make statements easier to read.
 
 SQL statements can be written on a single line or split over multiple lines.

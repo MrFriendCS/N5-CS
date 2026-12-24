@@ -43,7 +43,7 @@ SELECT *
 A complex search combines two or more conditions using logical operators.
 
 
-#### AND
+### AND
 
 Both conditions must be 'True' for a record to be selected.
 

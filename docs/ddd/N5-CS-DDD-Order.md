@@ -15,7 +15,7 @@ SELECT *
     ORDER BY species ASC;
 ```
 
-```
+``` sql
 SELECT *
     FROM Vaccination
     WHERE vaxDate > "2020-01-01"

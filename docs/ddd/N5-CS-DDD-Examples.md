@@ -3,12 +3,12 @@
 
 ## Display data
 
-Select various fields from two tables, with two search conditions and ordered on two fields.
+Select fields from two linked tables, using one search condition and sorting on two fields.
 
 ``` sql
 SELECT Pet.name,
        species,
-       Vaccination.vaxType,
+       Vaccination.name,
        vaxDate
     FROM Pet,
          Vaccination

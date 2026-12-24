@@ -18,7 +18,7 @@ INSERT INTO Pet
 
 ``` sql
 INSERT INTO Vaccination
-    VALUES (26, 1, "2026-04-17", "Cat Flu", FALSE);
+    VALUES (26, 1, "2026-04-17", "Cat Flu", FALSE, 19.30);
 ```
 
 
