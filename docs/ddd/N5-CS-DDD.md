@@ -22,7 +22,7 @@ An individual statement will run without a semicolon but multiple statements wil
 
 | Term                | Definition |
 | ----                | ---------- |
-| Database            | An collection of data |
+| Database            | An organised collection of related data |
 | Relational database | A database that stores data in tables linked using keys |
 | Table               | A collection of records about one type of entity |
 | Record              | A collection of related fields describing one instance of an entity |
@@ -69,10 +69,10 @@ The first 4 records of the data used in the examples are shown in the following 
 
 | vaxID | petID | vaxDate    | name             | reaction | price |
 | :---: | :---: | -------    | ----             | -------- | ----- |
-| 1     | 13    | 2019-09-03 | Distemper        | TRUE     | 45.00 |
-| 2     | 5     | 2020-06-23 | Canine hepatitis | FALSE    | 35.50 |
-| 3     | 1     | 2015-12-17 | Cat Flu          | FALSE    | 12.99 |
-| 4     | 17    | 2015-10-05 | Cat Flu          | FALSE    | 12.99 |
+| 1     | 13    | 2019-09-03 | Distemper        | TRUE     | 34.75 |
+| 2     | 5     | 2020-06-23 | Canine hepatitis | FALSE    | 27.55 |
+| 3     | 1     | 2015-12-17 | Cat Flu          | FALSE    | 19.30 |
+| 4     | 17    | 2015-10-05 | Cat Flu          | FALSE    | 19.30 |
 
 
 ## ER Diagram

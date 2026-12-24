@@ -45,7 +45,7 @@ A complex search combines two or more conditions using logical operators.
 
 ### AND
 
-Both conditions must be 'True' for a record to be selected.
+Both conditions must be `True` for a record to be selected.
 
 ``` sql
 SELECT *
@@ -57,7 +57,7 @@ SELECT *
 
 ### OR
 
-One or both conditions must be 'True' for a record to be selected.
+One or both conditions must be `True` for a record to be selected.
 
 ``` sql
 SELECT *
