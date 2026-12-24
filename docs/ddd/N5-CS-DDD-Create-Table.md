@@ -51,6 +51,13 @@
 | paid         |       | text    | 7     | Y     | Restricted choice: Nothing, Part, All |
 
 
+### Referential Integrity
+
+Referential integrity ensures that a foreign key value in one table refers to an existing primary key value in the related table.
+
+This prevents records from referring to records that do not exist.
+
+
 ### SQL
 
 ``` sql
@@ -71,7 +78,7 @@ CREATE TABLE Repair (
     repairDate DATE,
     costEstimate FLOAT 
         CHECK (costEstimate >= 0.0),
-    costActual REAL 
+    costActual FLOAT 
         CHECK (costActual >= 0.0),
     completed BOOL NOT NULL,
     paid VARCHAR(7) NOT NULL

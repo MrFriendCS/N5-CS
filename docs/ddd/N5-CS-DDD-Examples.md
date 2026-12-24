@@ -8,7 +8,7 @@ Select various fields from two tables, with two search conditions and ordered on
 ``` sql
 SELECT Pet.name,
        species,
-       Vaccination.name,
+       Vaccination.vaxType,
        vaxDate
     FROM Pet,
          Vaccination

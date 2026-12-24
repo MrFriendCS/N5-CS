@@ -18,10 +18,11 @@ SELECT *
 
 ## Selected Fields
 
-To select one, or more fields, their names are used.
+To select one or more fields, their names are listed after the `SELECT` keyword.
+The fields are displayed in the order in which they are listed.
 
 ``` sql
-SELECT name,
-       species
+SELECT species,
+       name       
     FROM Pet;
 ```

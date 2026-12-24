@@ -9,3 +9,5 @@ DELETE FROM Pet
 ```
 
 **Caution**: without the `WHERE` clause all records would be deleted!
+
+**Note:** A record may be prevented from being deleted if its primary key is still referenced by records in another table.

@@ -1,6 +1,7 @@
 # Equi-join
 
-Tables are joined using the primary key of one table and the foreign key of the other table.
+An equi-join links records from two tables where the values in the specified fields are equal.
+In these examples, the primary key of one table is matched with the foreign key of another table.
 
 
 ## Generic
@@ -24,4 +25,14 @@ SELECT *
     FROM Pet,
          Vaccination
     WHERE pet.petID = vaccination.petID;
+```
+
+``` sql
+SELECT Pet.name,
+       species,
+       Vaccination.name,
+       vaxDate
+    FROM Pet,
+         Vaccination
+    WHERE Pet.petID = Vaccination.petID;
 ```

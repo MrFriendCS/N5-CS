@@ -19,7 +19,7 @@ To view the field names, keys, data types, and validation of a table the `sqlite
 ``` sql
 SELECT sql
     FROM sqlite_schema
-    WHERE tbl_name = "vaccination";
+    WHERE tbl_name = "Vaccination";
 ```
 
 The output will look similar to:
@@ -112,7 +112,7 @@ ALTER TABLE NewVaccination
 
 ## 8. Turn on referential integrity
 
-If referential integrity was turned off, it will needed to be turned on.
+If referential integrity was turned off, it will need to be turned on.
 
 ``` sql
 PRAGMA foreign_keys = on;

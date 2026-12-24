@@ -3,7 +3,7 @@
 It is possible to sort the output of a search using `ORDER BY` and stating the field, or fields.
 Fields are sorted ascending, smallest to largest, by default.
 
-To change the sort order of a field to descending the keyword `DESC` used.
+To change the sort order of a field to descending the keyword `DESC` is used.
 The keyword `ASC` is not needed but can be used to explicitly sort ascending.
 
 
@@ -15,11 +15,18 @@ SELECT *
     ORDER BY species ASC;
 ```
 
+```
+SELECT *
+    FROM Vaccination
+    WHERE vaxDate > "2020-01-01"
+    ORDER BY vaxDate DESC;
+```
+
 
 ## Multiple Sort
 
-The output can be sorted using multiple fields.
-In this example, first by `species` then by `name`.
+The records are first sorted by `species` in descending alphabetical order.
+Records containing the same `species` are then sorted by `name` in ascending alphabetical order.
 
 ``` sql
 SELECT *

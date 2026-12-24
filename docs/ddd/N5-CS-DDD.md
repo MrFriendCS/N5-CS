@@ -8,36 +8,43 @@ They will work with [DB Browser for SQLite](https://sqlitebrowser.org/).
 
 These notes are focused on N5 Computing Science so some terms might be used differently.
 
-SQLite, and SQL, keywords are not case sensitive.
-The following are all equally valid:
+SQLite, and SQL, keywords are not-case sensitive.
+In these notes, keywords are written in uppercase to make statements easier to read.
 
-``` sql
-SELECT / SeLeCt / select
-```
-
-In the examples, the keywords will be in uppercase.
-
-SQLite, and SQL, is not whitespace sensitive.
-This means a statement can be all on a single line or split over multiple lines.
-In general, the examples have one keyword per line.
+SQL statements can be written on a single line or split over multiple lines.
+Indentation and line breaks can make statements easier to read.
 
 The statements are terminated with a semicolon, **`;`**.
 An individual statement will run without a semicolon but multiple statements will not.
 
 
+## Terms
+
+| Term                | Definition |
+| ----                | ---------- |
+| Database            | An collection of data |
+| Relational database | A database that stores data in tables linked using keys |
+| Table               | A collection of records about one type of entity |
+| Record              | A collection of related fields describing one instance of an entity |
+| Field               | An individual item of data within a record |
+| Primary key         | A field that uniquely identifies each record in a table |
+| Foreign key         | A field that references a primary key in another table |
+| Query               | A request to retrieve or manipulate data in a database |
+
+
 ## Attribute types (Data types)
 
 SQLite has fewer data types than SQL.
-However, SQL datatypes can be used and SQLite will match these to it's own datatypes.
+However, SQL data types can be used and SQLite will match these to its own data types.
 
-| Data type        | Example data |
-| ---------        | ------------ |
-| Text             | "Cat", "01871 810100" |
-| Number (INTEGER) | -99, 0, 99 |
-| Number (FLOAT)   | -99.0, 0.0, 99.0 |
-| Date             | "2024-02-29" |
-| Time             | "13:15:00" |
-| Boolean          | TRUE, FALSE |
+| N5 CS   | Data type | Example data |
+| -----   | --------- | ------------ |
+| Text    | VARCHAR   | "Cat", "01871 810100" |
+| Number  | INTEGER   | -99, 0, 99 |
+| Number  | FLOAT     | -99.0, 0.0, 99.0 |
+| Date    | DATE      | "2024-02-29" |
+| Time    | TIME      | "13:15:00" |
+| Boolean | BOOL      | TRUE, FALSE |
 
 
 ## Example Data
@@ -50,18 +57,18 @@ The first 4 records of the data used in the examples are shown in the following 
 
 ### Table: Pet
 
-| petID | name     | species | dob |
-| :---: | ----     | ------- | --- |
-| 1     | Hans     | Cat     | 2015-09-22 |
-| 2     | Minnnie  | Gerbil  | 2021-05-24 |
-| 3     | Bo       | Rabbit  | 2011-10-13 |
-| 4     | Joscelin | Gerbil  | 2022-02-19 |
+| petID | name    | species | dob |
+| :---: | ----    | ------- | --- |
+| 1     | Hans    | Cat     | 2018-09-21 |
+| 2     | Minnie  | Gerbil  | 2024-05-23 |
+| 3     | Bo      | Rabbit  | 2014-10-12 |
+| 4     | Jocelyn | Gerbil  | 2025-02-18 |
 
 
 ### Table: Vaccination
 
-| vaxID | petID | vaxDate    | vaxTame          | reaction | price |
-| :---: | :---: | -------    | ----             | :------: | ----- |
+| vaxID | petID | vaxDate    | name             | reaction | price |
+| :---: | :---: | -------    | ----             | -------- | ----- |
 | 1     | 13    | 2019-09-03 | Distemper        | TRUE     | 45.00 |
 | 2     | 5     | 2020-06-23 | Canine hepatitis | FALSE    | 35.50 |
 | 3     | 1     | 2015-12-17 | Cat Flu          | FALSE    | 12.99 |
@@ -73,7 +80,7 @@ The first 4 records of the data used in the examples are shown in the following 
 ![N5 DDD Entity Relationship Diagram](N5-CS-DDD.png "ER Diagram")
 
 
-### Views tables
+### View tables
 
 To view all the tables in the database the `name` field of the `sqlite_schema` table is displayed.
 
